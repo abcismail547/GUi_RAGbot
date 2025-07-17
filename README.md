@@ -18,6 +18,22 @@ This is a graphical user interface (GUI) for a Retrieval-Augmented Generation (R
 2.  **Vector Database:** The embeddings are stored in a FAISS vector database, which allows for efficient similarity search.
 3.  **RAG:** When you ask a question, the application generates an embedding for your query, searches the vector database for the most relevant document chunks, and then uses those chunks as context for the LLM to generate an answer.
 
+## Prerequisites
+
+This application uses Tesseract for Optical Character Recognition (OCR) to extract text from images. You must have the Tesseract OCR engine installed on your system.
+
+- **Windows:** Download and run the installer from the [Tesseract at UB Mannheim](https://github.com/UB-Mannheim/tesseract/wiki) page. Make sure to add the Tesseract installation directory to your system's `PATH` environment variable.
+- **macOS:** You can install it using Homebrew:
+  ```bash
+  brew install tesseract
+  ```
+- **Linux (Debian/Ubuntu):**
+  ```bash
+  sudo apt-get install tesseract-ocr
+  ```
+
+Please ensure the `tesseract` command is accessible from your terminal before running the application.
+
 ## Getting Started
 
 1.  **Clone the repository:**
