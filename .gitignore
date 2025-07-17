@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+*.egg-info/
+dist/
+build/
+*.spec
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.suo
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Project-specific
+rag_faiss_index.bin
+rag_faiss_texts.json
+.env
